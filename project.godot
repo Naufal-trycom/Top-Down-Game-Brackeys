@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="TOP DOWN GAME BRANKEYS"
-run/main_scene="uid://d2lghxqoap4vh"
+run/main_scene="uid://bbihb4ysbp2hp"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 

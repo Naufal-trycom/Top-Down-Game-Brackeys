@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://bbihb4ysbp2hp"]
+
+[ext_resource type="FontFile" uid="uid://bojij35cb587k" path="res://Asset/fonts/PixelOperator8-Bold.ttf" id="1_1ehe0"]
+[ext_resource type="FontFile" uid="uid://dq8voh8ips1u" path="res://Asset/fonts/PixelOperator8.ttf" id="2_ce3w2"]
+[ext_resource type="Script" uid="uid://cb08axuam3neg" path="res://Script/play.gd" id="3_n45e2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5bdln"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0.298707, 0.52471495, 0.62744707, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+corner_detail = 1
+shadow_color = Color(0, 0, 0, 0.3019608)
+shadow_size = 14
+
+[node name="MainMenu" type="Control" unique_id=553682709]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=189714555]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.13725491)
+
+[node name="GameTitle" type="Label" parent="." unique_id=2114908788]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -394.0
+offset_top = 140.0
+offset_right = 394.0
+offset_bottom = 201.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_1ehe0")
+theme_override_font_sizes/font_size = 60
+text = "Knight Parkour"
+
+[node name="Play" type="Button" parent="." unique_id=1865627504]
+custom_minimum_size = Vector2(80, 20)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.68
+anchor_right = 0.5
+anchor_bottom = 0.68
+offset_left = -117.0
+offset_top = -0.14001465
+offset_right = 117.0
+offset_bottom = 38.859985
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_ce3w2")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_5bdln")
+text = "Play Game"
+script = ExtResource("3_n45e2")
+
+[connection signal="pressed" from="Play" to="Play" method="_on_pressed"]
