@@ -31,6 +31,14 @@ func add_point():
 
 const WIN_SCREEN_SCENE := preload("res://Scenes/win_screen.tscn")
 
+func _get_next_level_path() -> String:
+	var current_path := get_tree().current_scene.scene_file_path
+	if current_path == "res://Scenes/game.tscn":
+		return "res://Scenes/level_1.tscn"
+	elif current_path == "res://Scenes/level_1.tscn":
+		return "res://Scenes/level_2.tscn"
+	return ""
+
 func _trigger_win() -> void:
 	# Tunggu 1 detik agar animasi & SFX koin terakhir selesai terlebih dahulu
 	await get_tree().create_timer(1.0).timeout
@@ -39,5 +47,6 @@ func _trigger_win() -> void:
 	canvas_layer.layer = 10
 	canvas_layer.process_mode = Node.PROCESS_MODE_ALWAYS
 	var win_screen := WIN_SCREEN_SCENE.instantiate()
+	win_screen.next_level_scene = _get_next_level_path()
 	canvas_layer.add_child(win_screen)
 	get_tree().current_scene.add_child(canvas_layer)
