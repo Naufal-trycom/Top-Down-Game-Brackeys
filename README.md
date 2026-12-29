@@ -1,8 +1,9 @@
-# Top-Down Game (Brackeys)
+# Top-Down Game (Brackeys) — Knight Parkour
 
 Game 2D yang dikembangkan menggunakan **Godot Engine** dengan aset dan referensi dari tutorial **Brackeys**.
 
-**Status:** Selesai
+**Status:** Selesai  
+**Play Demo (Browser):** https://naufal-trycom.itch.io/knight-parkour
 
 ---
 
